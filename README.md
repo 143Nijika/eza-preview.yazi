@@ -16,7 +16,7 @@ Tree mode:
 ## Installation
 
 ```sh
-ya pkg add ahkohd/eza-preview
+ya pkg add 143Nijika/eza-preview
 ```
 
 ## Usage

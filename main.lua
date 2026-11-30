@@ -112,6 +112,10 @@ function M:peek(job)
 	if is_tree then
 		table.insert(args, "--tree")
 		table.insert(args, string.format("--level=%d", level))
+	-- The two lines that caused a fork (start)
+	else
+		table.insert(args, "--oneline")
+	-- The two lines that caused a fork (end)
 	end
 	if icons then
 		table.insert(args, "--icons=always")
